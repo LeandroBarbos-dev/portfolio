@@ -3,93 +3,434 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leandro Barbosa - DEV</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfólio de Leandro Barbosa — Desenvolvedor Full-Stack Júnior, graduando em Sistemas de Informação pela UFOP e Técnico em Desenvolvimento de Sistemas pelo CEFET-MG.">
+    <title>Leandro Barbosa | Desenvolvedor Full-Stack</title>
+
     <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
 <body>
-    <header>
-        <div class="interface">
-            <div class="logo">
-                <a href="">
-                    <img class="logo-img" src="images/logo2.png" alt="logo LDEV">
-                </a>
-            </div>
-            <nav class="menu-desktop">
+    <header id="header">
+        <div class="interface header-container">
+            <a href="#inicio" class="logo" aria-label="Início">
+                <img class="logo-img" src="images/logo2.png" alt="Logo Leandro Barbosa">
+                <span class="logo-text">Leandro<span>.dev</span></span>
+            </a>
+
+            <nav class="menu-desktop" aria-label="Navegação principal">
                 <ul>
-                   
                     <li><a href="#inicio">Início</a></li>
-                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#especialidades">Stack</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
-            <div class="btn-contato">
-                <a href="#contato"><button>Contato</button></a>
+
+            <div class="header-actions">
+                <a class="btn-outline btn-sm" href="assets/Curriculo_Leandro_Barbosa_2026.pdf" target="_blank" rel="noopener noreferrer">
+                    <ion-icon name="document-text-outline"></ion-icon>
+                    <span>Currículo</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
             </div>
         </div>
+
+        <nav class="menu-mobile" id="menu-mobile" aria-label="Menu mobile">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#especialidades">Stack</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li>
+                    <a href="assets/Curriculo_Leandro_Barbosa_2026.pdf" target="_blank" rel="noopener noreferrer">
+                        Baixar Currículo (PDF)
+                    </a>
+                </li>
+            </ul>
+        </nav>
     </header>
 
     <main>
         <section id="inicio" class="inicio">
-    <div class="interface chamada-inicial">
-        <div class="texto-chamada">
-            <h1><span class="branco">Desenvolvedor</span> <span class="ciano">Web & Mobile</span></h1>
-            <p>Sou Leandro Barbosa, técnico em Desenvolvimento de Sistemas. Crio soluções digitais com foco em performance, usabilidade e resultados reais.</p>
-            <a class='btn-projetos' href="#projetos"><button>Ver Projetos</button></a>
-        </div>
-        <div class="imagem-chamada">
-            <img src="images/leo.png" alt="Leandro desenvolvendo">
-        </div>
-    </div>
-</section>
+            <div class="interface chamada-inicial">
+                <div class="texto-chamada">
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span>Sistemas de Informação (UFOP) • CEFET-MG</span>
+                    </div>
+
+                    <h1>
+                        Desenvolvedor <span class="destaque">Full-Stack Júnior</span>
+                    </h1>
+
+                    <p>
+                        Olá! Sou <strong>Leandro Barbosa</strong>, graduando em Sistemas de Informação pela UFOP e Técnico em Desenvolvimento de Sistemas pelo CEFET-MG. Construo aplicações web, mobile e APIs REST funcionais, organizadas e centradas no usuário.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn-primary" href="#projetos">
+                            <span>Ver Projetos</span>
+                            <ion-icon name="arrow-down-outline"></ion-icon>
+                        </a>
+                        <a class="btn-outline" href="assets/Curriculo_Leandro_Barbosa_2026.pdf" target="_blank" rel="noopener noreferrer">
+                            <ion-icon name="download-outline"></ion-icon>
+                            <span>Baixar Currículo</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/LeandroBarbos-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <ion-icon name="logo-github"></ion-icon>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/leandrobarbosa-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:leandrobpa.dev@gmail.com" aria-label="Email">
+                            <ion-icon name="mail-outline"></ion-icon>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="imagem-chamada">
+                    <div class="avatar-frame">
+                        <img src="images/leo.png" alt="Leandro Barbosa desenvolvendo">
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <section id="especialidades" class="especialidades">
             <div class="interface">
-                <h2>Minhas <span>Especialidades</span></h2>
-                <ul class="cards">
-                    <li><strong><ion-icon name="globe-outline"></ion-icon><br>Desenvolvimento Web</strong><br>Especializado em <strong>PHP</strong>, <strong>HTML</strong>, <strong>CSS</strong>, e <strong>JavaScript</strong>. Criação de sistemas robustos, rápidos e de alta performance.</li>
-                    <li><strong><ion-icon name="phone-portrait-outline"></ion-icon><br>Desenvolvimento Mobile</strong><br>Experiência com <strong>Ionic</strong> e <strong>Angular</strong> para criação de aplicativos híbridos, focados em experiência do usuário e integração com APIs.</li>
-                    <li><strong><ion-icon name="settings-outline"></ion-icon><br>APIs</strong><br>Desenvolvimento de <strong>APIs REST</strong> utilizando <strong>PHP</strong> ou <strong>Java</strong>, com foco na escalabilidade e segurança das integrações.</li>
-                </ul>
+                <div class="section-header">
+                    <span class="section-tag">Competências Técnicas</span>
+                    <h2>Stack &amp; <span>Especialidades</span></h2>
+                    <p>Tecnologias que utilizo no dia a dia para tirar ideias do papel e entregar software completo.</p>
+                </div>
+
+                <div class="stack-grid">
+                    <article class="stack-card">
+                        <div class="card-icon">
+                            <ion-icon name="layers-outline"></ion-icon>
+                        </div>
+                        <h3>Front-End &amp; Mobile</h3>
+                        <p>Interfaces responsivas, aplicativos híbridos mobile-first, PWAs offline-first e experiências interativas com Canvas e SVG.</p>
+                        <div class="tech-tags">
+                            <span>JavaScript</span>
+                            <span>TypeScript</span>
+                            <span>Angular</span>
+                            <span>Ionic</span>
+                            <span>HTML5 / CSS3</span>
+                            <span>PWA</span>
+                            <span>Canvas / SVG</span>
+                        </div>
+                    </article>
+
+                    <article class="stack-card">
+                        <div class="card-icon">
+                            <ion-icon name="server-outline"></ion-icon>
+                        </div>
+                        <h3>Back-End &amp; Bancos de Dados</h3>
+                        <p>APIs REST seguras com autenticação JWT, modelagem relacional e NoSQL em tempo real com controle de acesso por usuário.</p>
+                        <div class="tech-tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>APIs REST</span>
+                            <span>PostgreSQL</span>
+                            <span>MySQL</span>
+                            <span>Firestore</span>
+                            <span>PHP / Java</span>
+                        </div>
+                    </article>
+
+                    <article class="stack-card">
+                        <div class="card-icon">
+                            <ion-icon name="cloud-done-outline"></ion-icon>
+                        </div>
+                        <h3>Cloud, Fluxo &amp; IA</h3>
+                        <p>Deploy em nuvem, versionamento colaborativo com Pull Requests e Code Review, além de fluxos acelerados com IA generativa.</p>
+                        <div class="tech-tags">
+                            <span>Firebase</span>
+                            <span>Supabase</span>
+                            <span>Vercel</span>
+                            <span>Git &amp; GitHub</span>
+                            <span>Docker (noções)</span>
+                            <span>Gemini API</span>
+                            <span>Go / C (noções)</span>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section id="sobre" class="sobre">
             <div class="interface">
-                <h2><span>Sobre</span> Mim</h2>
-                <p>Sou técnico em Desenvolvimento de Sistemas formado pelo <strong>CEFET-MG</strong> e possuo uma ampla experiência no desenvolvimento de soluções tecnológicas. Ao longo da minha carreira, me especializei na criação de <strong>aplicações web e móveis</strong>, sempre utilizando as melhores práticas e ferramentas do mercado.</p>
-                <p>Trabalho com <strong>PHP</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong> e <strong>Ionic/Angular</strong> para construir projetos modernos e escaláveis. Além disso, tenho experiência sólida no desenvolvimento de <strong>APIs REST</strong> com <strong>PHP</strong> e <strong>Java</strong>, sempre buscando otimizar as integrações e a comunicação entre sistemas.</p>
-                <p>Minha paixão pela tecnologia não se limita apenas ao meu trabalho. Também sou entusiasta de <strong>programação de jogos</strong>, o que me permite explorar diferentes abordagens criativas e técnicas. Estou sempre em busca de evolução e novas oportunidades para aplicar meu conhecimento e aprender mais.</p>
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <span class="section-tag">Trajetória</span>
+                        <h2><span>Sobre</span> Mim</h2>
+                        <p>
+                            Sou graduando em <strong>Sistemas de Informação pela UFOP</strong> (Campus João Monlevade) e Técnico em Desenvolvimento de Sistemas formado pelo <strong>CEFET-MG</strong>. Minha base combina prática real de estágio, projetos pessoais completos e colaboração em equipe na universidade.
+                        </p>
+                        <p>
+                            Tenho facilidade em transitar entre o front-end e o back-end — desde apps mobile com <strong>Ionic/Angular</strong> e PWAs sincronizados no <strong>Firebase</strong> até APIs REST com <strong>Node.js, Express e PostgreSQL</strong>. Também utilizo ferramentas de IA (como Antigravity e Gemini API) para acelerar prototipação e análise de código sem abrir mão da organização.
+                        </p>
+                        <p>
+                            Fora do código corporativo, sou entusiasta de <strong>programação de jogos e ferramentas criativas</strong>, o que me levou a explorar HTML5 Canvas e SVG em plataformas interativas como o PANTHEON.
+                        </p>
+                    </div>
+
+                    <div class="formacao-lista">
+                        <h3>Formação Acadêmica &amp; Complementar</h3>
+
+                        <div class="edu-card">
+                            <span class="edu-period">2025/2 – Presente (Previsão: 2029/1)</span>
+                            <h4>Bacharelado em Sistemas de Informação</h4>
+                            <p>Universidade Federal de Ouro Preto (UFOP) — 4º período regular</p>
+                        </div>
+
+                        <div class="edu-card">
+                            <span class="edu-period">2022 – 2024 (Concluído)</span>
+                            <h4>Técnico Integrado em Desenvolvimento de Sistemas</h4>
+                            <p>CEFET-MG — Campus Timóteo</p>
+                        </div>
+
+                        <div class="edu-card">
+                            <span class="edu-period">2025</span>
+                            <h4>Projeto Jovem Falcão</h4>
+                            <p>Gerando Falcões &amp; Fundação Monique Leclercq — Liderança, inteligência emocional e trabalho em equipe</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="projetos" class="projetos">
             <div class="interface">
-                <h2><span>Projetos</span> Recentes</h2>
-                <div class="cards">
-                   <div class="img-port" style="background-image: url(images/marcenaria.png);"></div>
-                   <div class="img-port" style="background-image: url(images/roupa.png);"></div>
+                <div class="section-header">
+                    <span class="section-tag">Portfólio</span>
+                    <h2><span>Projetos</span> Recentes</h2>
+                    <p>Seleção dos principais projetos de estágio, pessoais, acadêmicos e extensão desenvolvidos recentemente.</p>
+                </div>
+
+                <div class="projetos-filtros" role="tablist" aria-label="Filtrar projetos por categoria">
+                    <button class="filtro-btn active" data-filter="all" type="button">Todos (5)</button>
+                    <button class="filtro-btn" data-filter="web" type="button">Web &amp; PWA</button>
+                    <button class="filtro-btn" data-filter="mobile" type="button">Mobile &amp; API</button>
+                    <button class="filtro-btn" data-filter="ufop" type="button">UFOP &amp; Extensão</button>
+                </div>
+
+                <div class="projetos-grid">
+                    <!-- 1. MoveMentor -->
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-top">
+                            <span class="project-badge badge-stage">Estágio Técnico • 2024–2026</span>
+                            <a class="project-icon-link" href="https://github.com/LeandroBarbos-dev/MoveMentor" target="_blank" rel="noopener noreferrer" aria-label="Repositório MoveMentor no GitHub">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </a>
+                        </div>
+                        <h3>MoveMentor</h3>
+                        <p class="project-subtitle">Aplicativo Mobile de Saúde e Treinos</p>
+                        <p class="project-desc">
+                            App híbrido Android para gestão de treinos, fichas personalizadas, acompanhamento biométrico (IMC e medidas) e registro de corridas com GPS. Back-end evoluído de PHP/MySQL para API REST em Node.js + Express + PostgreSQL (Supabase) com autenticação JWT.
+                        </p>
+                        <div class="tech-tags">
+                            <span>Ionic</span>
+                            <span>Angular</span>
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                            <span>Capacitor</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/LeandroBarbos-dev/MoveMentor" target="_blank" rel="noopener noreferrer">
+                                Ver código no GitHub <ion-icon name="open-outline"></ion-icon>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. Dayflow -->
+                    <article class="project-card" data-category="web">
+                        <div class="project-top">
+                            <span class="project-badge badge-personal">Projeto Pessoal • 2026</span>
+                            <a class="project-icon-link" href="https://github.com/LeandroBarbos-dev/Dayflow" target="_blank" rel="noopener noreferrer" aria-label="Repositório Dayflow no GitHub">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </a>
+                        </div>
+                        <h3>Dayflow</h3>
+                        <p class="project-subtitle">Aplicativo Web (PWA) de Produtividade e Rotinas</p>
+                        <p class="project-desc">
+                            PWA responsivo com suporte offline, login Google e sincronização em tempo real entre computador e celular. Conta com agenda recorrente, cronômetro sincronizado, gráficos, grupos compartilhados e integração opcional com a Gemini API para estruturar rotinas.
+                        </p>
+                        <div class="tech-tags">
+                            <span>JavaScript</span>
+                            <span>PWA</span>
+                            <span>Firebase Auth</span>
+                            <span>Firestore</span>
+                            <span>Gemini API</span>
+                            <span>Vercel</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/LeandroBarbos-dev/Dayflow" target="_blank" rel="noopener noreferrer">
+                                Ver código no GitHub <ion-icon name="open-outline"></ion-icon>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. PANTHEON -->
+                    <article class="project-card" data-category="web">
+                        <div class="project-top">
+                            <span class="project-badge badge-personal">Projeto Pessoal • 2026</span>
+                            <a class="project-icon-link" href="https://github.com/LeandroBarbos-dev/Pantheon" target="_blank" rel="noopener noreferrer" aria-label="Repositório PANTHEON no GitHub">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </a>
+                        </div>
+                        <h3>PANTHEON</h3>
+                        <p class="project-subtitle">Plataforma Web de Mesa Virtual (VTT) para RPG</p>
+                        <p class="project-desc">
+                            Plataforma colaborativa em tempo real com permissões separadas para Mestre e Jogadores. Possui mapa tático interativo em Canvas (zoom, grid, desenho, tokens), ficha automatizada com rolagem de dados, editor de árvores de habilidades em SVG e import/export em JSON.
+                        </p>
+                        <div class="tech-tags">
+                            <span>JavaScript</span>
+                            <span>HTML5 Canvas</span>
+                            <span>SVG</span>
+                            <span>Firebase</span>
+                            <span>REST API</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/LeandroBarbos-dev/Pantheon" target="_blank" rel="noopener noreferrer">
+                                Ver código no GitHub <ion-icon name="open-outline"></ion-icon>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. DECSI Learning -->
+                    <article class="project-card" data-category="ufop web">
+                        <div class="project-top">
+                            <span class="project-badge badge-ufop">UFOP em Equipe • 2026</span>
+                            <a class="project-icon-link" href="https://github.com/Decsi-Learning/learning-platform" target="_blank" rel="noopener noreferrer" aria-label="Repositório DECSI Learning no GitHub">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </a>
+                        </div>
+                        <h3>DECSI Learning</h3>
+                        <p class="project-subtitle">Plataforma Interativa de Aprendizagem (AEDS I e II)</p>
+                        <p class="project-desc">
+                            Plataforma educacional desenvolvida em equipe para reunir conteúdos de Algoritmos e Estruturas de Dados em trilhas interativas, quizzes e aulas narradas. Atuação na trilha de Busca e Ordenação, melhorias de interface e fluxo Git com Pull Requests e Code Review.
+                        </p>
+                        <div class="tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Git &amp; GitHub (PRs)</span>
+                            <span>Markdown</span>
+                            <span>C</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/Decsi-Learning/learning-platform" target="_blank" rel="noopener noreferrer">
+                                Ver código no GitHub <ion-icon name="open-outline"></ion-icon>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 5. Tecnostalgia ICEA -->
+                    <article class="project-card" data-category="ufop">
+                        <div class="project-top">
+                            <span class="project-badge badge-wip">Extensão UFOP • Em andamento</span>
+                            <span class="project-status-icon" title="Projeto institucional em desenvolvimento">
+                                <ion-icon name="construct-outline"></ion-icon>
+                            </span>
+                        </div>
+                        <h3>Tecnostalgia ICEA</h3>
+                        <p class="project-subtitle">Portal Web e Acervo Digital Histórico de TI</p>
+                        <p class="project-desc">
+                            Atuação na arquitetura e planejamento técnico do portal oficial de extensão da UFOP para divulgação de eventos e acervo histórico. Integração via API REST entre o novo portal (em desenvolvimento com Go) e o repositório WordPress/Tainacan.
+                        </p>
+                        <div class="tech-tags">
+                            <span>Arquitetura Web</span>
+                            <span>Go</span>
+                            <span>WordPress / Tainacan</span>
+                            <span>API REST</span>
+                            <span>HTML5 / CSS3</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="wip-note">Em desenvolvimento institucional (ICEA-UFOP)</span>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section id="contato" class="contato">
             <div class="interface">
-                <h2><span>Entre</span> em Contato</h2>
-                <p>Ficarei feliz em conversar sobre como posso contribuir para o seu próximo projeto ou esclarecer dúvidas sobre minhas experiências e habilidades.</p>
-                <p><strong>Email</strong>: <a href="mailto:leandrobpa.dev@gmail.com">leandrobpa.dev@gmail.com</a></p>
-                <p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/leandrobarbosa-dev" target="_blank">leandrobarbosa-dev</a></p>
+                <div class="contato-box">
+                    <span class="section-tag">Vamos conversar?</span>
+                    <h2><span>Entre</span> em Contato</h2>
+                    <p>
+                        Estou aberto a oportunidades de estágio, desenvolvimento júnior e projetos colaborativos. Fique à vontade para entrar em contato pelos canais abaixo.
+                    </p>
+
+                    <div class="contato-links">
+                        <div class="contato-item">
+                            <ion-icon name="mail-outline"></ion-icon>
+                            <div>
+                                <span class="contato-label">E-mail</span>
+                                <a href="mailto:leandrobpa.dev@gmail.com" id="email-link">leandrobpa.dev@gmail.com</a>
+                            </div>
+                            <button class="copy-btn" id="copy-email" type="button" title="Copiar e-mail">
+                                <ion-icon name="copy-outline"></ion-icon>
+                            </button>
+                        </div>
+
+                        <a class="contato-item" href="https://www.linkedin.com/in/leandrobarbosa-dev" target="_blank" rel="noopener noreferrer">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                            <div>
+                                <span class="contato-label">LinkedIn</span>
+                                <span>/in/leandrobarbosa-dev</span>
+                            </div>
+                        </a>
+
+                        <a class="contato-item" href="https://github.com/LeandroBarbos-dev" target="_blank" rel="noopener noreferrer">
+                            <ion-icon name="logo-github"></ion-icon>
+                            <div>
+                                <span class="contato-label">GitHub</span>
+                                <span>github.com/LeandroBarbos-dev</span>
+                            </div>
+                        </a>
+
+                        <div class="contato-item">
+                            <ion-icon name="location-outline"></ion-icon>
+                            <div>
+                                <span class="contato-label">Localização</span>
+                                <span>João Monlevade, MG</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="interface">
-            <p>&copy; 2025 Leandro Barbosa. Todos os direitos reservados.</p>
+        <div class="interface footer-content">
+            <p>&copy; 2026 Leandro Barbosa. Todos os direitos reservados.</p>
+            <p class="footer-sub">Desenvolvido com HTML5, CSS3 &amp; JavaScript.</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
