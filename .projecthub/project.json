@@ -1,0 +1,14 @@
+{
+  "displayName": "portfolio",
+  "description": "Portfólio pessoal web publicado no GitHub Pages (HTML, CSS e JavaScript).",
+  "color": "#3b82f6",
+  "icon": "hub://icons/portfolio-1797691204209.png",
+  "banner": "linear-gradient(135deg, #1e1b4b 0%, #3b82f6 50%, #06b6d4 100%)",
+  "status": "active",
+  "tags": [
+    "HTML/CSS"
+  ],
+  "runCommand": "",
+  "openCount": 1,
+  "lastOpenedAt": 1797700044131
+}
